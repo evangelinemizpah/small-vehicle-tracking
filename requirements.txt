@@ -1,0 +1,6 @@
+ultralytics
+scipy
+opencv-python
+torch
+torchvision
+numpy
